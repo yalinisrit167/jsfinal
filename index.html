@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> Registration & Quiz</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="demo.js"></script>
+</head>
+<body>
+
+  <h2> Event Registration & Quiz competition</h2>
+
+  
+  <div class="card" id="registration">
+    <h3>Register</h3>
+    <input type="text" id="name" placeholder="Enter Your Name">
+    <input type="email" id="email" placeholder="Enter Your Email">
+    <input type="number" id="age" placeholder="Enter Your Age">
+    <button onclick="registerUser()">Register</button>
+    <p id="regError" style="color:red;"></p>
+  </div>
+
+  
+  <div class="card hidden" id="quizSection">
+    <h3>Quiz</h3>
+    <form id="quizForm"></form>
+    <button onclick="submitQuiz()">Submit Answers</button>
+    <button id="next">Next</button>
+    <p id="quizMsg" style="color:blue;"></p>
+  </div>
+
+  
+  <div class="card hidden" id="resultSection">
+    <h3>Result</h3>
+    <p id="summary"></p>
+    <pre id="jsonOutput"></pre>
+  </div>
+
+  </body>
+</html>
+
+  
